@@ -1,0 +1,7 @@
+path: ../flood-detection-dataset
+train: train/images
+val: valid/images
+test: test/images
+
+names:
+  0: flood
